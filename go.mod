@@ -2,7 +2,7 @@ module github.com/compscidr/scholar
 
 go 1.25.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/PuerkitoBio/goquery v1.13.0
